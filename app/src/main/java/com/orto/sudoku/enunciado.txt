@@ -1,0 +1,15 @@
+Android Studio
+HAY UN ALGORITMO PARA CREAR EL SUDOKO Y LOS NUMEROS PARA LAS POSICIONES Y DEMAS
+-9 filas 9 columnas y 9 cuadrantes de 3*3
+-Una primera opción de nueva partida, puntuaciones (agrupado por niveles de dificultad) y salir( estas seguro que quieres salir )
+-3 niveles de dificultad (el mismo numero de números para todos)
+-Clicas en nueva partida y lo primero que te aparece es eligir nivel, introducir nombre y botón jugar
+-Un cronometro
+-Boton rendirse
+-Boton comprobar resultado
+-Nivel fácil:
+Cada posible error se marca en rojo
+Un botón de pistas pulsas en la celda y le das al botón
+-Nivel medio:
+Cada posible error se marca en rojo
+-Nivel dificil:

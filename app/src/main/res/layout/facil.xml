@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootDificil"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0EBD1"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnRendirse"
+        android:layout_width="252dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="54dp"
+        android:backgroundTint="#FFFFFF"
+        android:text="BANDERA BLANCA"
+        android:textColor="#241B1B"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ganadorText"
+        app:layout_constraintVertical_bias="0.578"
+        app:strokeColor="#000000"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="252dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#000000"
+        android:text="VOLVER"
+        android:textColor="#FDEBEB"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnRendirse"
+        app:layout_constraintVertical_bias="1.0"
+        app:strokeColor="#000000"
+        app:strokeWidth="2dp" />
+
+    <TextView
+        android:id="@+id/tvTituloDificil"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/aldrich"
+        android:gravity="center"
+        android:text="FÁCIL"
+        android:textColor="#101010"
+        android:textSize="60sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="Jugador: - | Tiempo: 00:00"
+        android:textColor="#101010"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloDificil" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardTablero"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvInfo"
+        app:layout_constraintBottom_toTopOf="@id/btnPista">
+
+        <GridLayout
+            android:id="@+id/gridSudoku"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="9"
+            android:rowCount="9" />
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- ✅ Botones alineados (misma altura / mismo tamaño) -->
+    <Button
+        android:id="@+id/btnPista"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="8dp"
+        android:backgroundTint="#009688"
+        android:text="PISTA"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/cardTablero"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnComprobar" />
+
+    <Button
+        android:id="@+id/btnComprobar"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="8dp"
+        android:backgroundTint="#2E7D32"
+        android:text="COMPROBAR"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/cardTablero"
+        app:layout_constraintStart_toEndOf="@id/btnPista"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- ✅ Texto "ENHORABUENA" debajo de ambos botones -->
+    <TextView
+        android:id="@+id/ganadorText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="#E8F5E9"
+        android:padding="10dp"
+        android:text="¡ENHORABUENA!"
+        android:textColor="#2E7D32"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/btnPista"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
